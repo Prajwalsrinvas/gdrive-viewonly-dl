@@ -86,6 +86,7 @@ python3 gdrive_dl.py "<link>"
 
 ## Limitations
 
+- **Public ("Anyone with the link") files only.** Requests are cookieless — there is no login. Files shared privately *to a specific account* (that require you to be signed in) can't be reached. For those, a browser-session-based approach is needed; cookie support is a possible future addition.
 - **Image-based output** — no selectable text / OCR.
 - **Not byte-identical** to the original (see caveat above).
 - **Folder pagination** — enumeration reads the first server-rendered batch of a folder; extremely large folders may list only the first page of items.
